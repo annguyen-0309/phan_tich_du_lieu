@@ -1,0 +1,10 @@
+{
+  "n_ratings": 1000209,
+  "n_users": 6040,
+  "n_movies": 3706,
+  "n_transactions": 6036,
+  "n_rules_custom": 66848,
+  "best_k": 2,
+  "best_silhouette": 0.29434346781989185,
+  "explained_variance_svd": 0.6015866637570262
+}

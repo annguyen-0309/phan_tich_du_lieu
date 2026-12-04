@@ -1,0 +1,11 @@
+{
+  "mean": {
+    "remaining_missing": 0,
+    "age_fill_value": null
+  },
+  "median": {
+    "remaining_missing": 0,
+    "age_fill_value": null
+  },
+  "chosen_strategy": "median_for_numeric_and_mode_for_categorical"
+}

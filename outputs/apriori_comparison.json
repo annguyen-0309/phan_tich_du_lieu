@@ -1,0 +1,8 @@
+{
+  "custom_itemsets": 814,
+  "mlxtend_itemsets": 814,
+  "common_itemsets": 814,
+  "only_custom": 0,
+  "only_mlxtend": 0,
+  "max_support_difference": 0.0
+}

@@ -1,0 +1,24 @@
+{
+  "rows": 1000209,
+  "duplicates": 0,
+  "missing": {
+    "user_id": 0,
+    "movie_id": 0,
+    "rating": 0,
+    "timestamp": 0,
+    "gender": 0,
+    "age": 0,
+    "occupation": 0,
+    "zip_code": 0,
+    "title": 0,
+    "genres": 0,
+    "user_mean_rating": 0,
+    "user_std_rating": 0,
+    "rating_normalized": 0,
+    "genres_list": 0,
+    "age_group": 0,
+    "liked": 0
+  },
+  "normalized_rating_mean": 7.157222203342511e-19,
+  "normalized_rating_std": 0.9969765573225797
+}
