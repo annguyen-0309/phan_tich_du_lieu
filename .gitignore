@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/raw/
+outputs/
+*.docx
+tools/
+report/
+san_pham_moc_kiem_tra/
+~$*.docx
+.DS_Store
